@@ -11,6 +11,7 @@ public class NarrativeController : MonoBehaviour
     [SerializeField] private NarrativeUI narrativeUI;
     [SerializeField] private NarrativeEvent centralEvent;
     [SerializeField] private SpriteController spriteController;
+    [SerializeField] private TurnController turnController;
 
     private NarrativeEvent currentEvent;
     private NarrativeEvent nextEvent;
@@ -156,6 +157,11 @@ public class NarrativeController : MonoBehaviour
     private void FinishEvent()
     {
         spriteController.ClearAllSprites();
+
+        if (currentEvent != centralEvent) 
+        {
+            turnController.PassTurn();
+        }
 
         if (!currentEvent.isTerminalEvent)
         {

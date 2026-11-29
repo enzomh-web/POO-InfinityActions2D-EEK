@@ -17,7 +17,7 @@ MonoBehaviour:
   - text: "O que fa\xE7o agora?"
     spriteConfigs:
     - spawnPos: {x: 0, y: 0.3}
-      prefab: {fileID: 0}
+      prefab: {fileID: 6816455410716362594, guid: 0e5f9163c8a95023a94d04a8140cb65f, type: 3}
       sprite: {fileID: 21300000, guid: a4830442a8dbc7a2c9bbff911014cbcd, type: 3}
       animations:
       - animationType: 1

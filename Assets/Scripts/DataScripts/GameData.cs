@@ -2,6 +2,7 @@ using UnityEngine;
 
 public static class GameData
 {
+    public static int turnsPassed;
     public enum SceneEnum
     {
         TITLE = 0,
@@ -9,5 +10,4 @@ public static class GameData
         CREDITS = 2,
         ENDGAME = 3
     }
-    public static float elapsedTime;
 }
