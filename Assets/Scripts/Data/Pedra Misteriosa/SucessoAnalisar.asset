@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventID: Falha Analisar
   steps:
-  - text: "Tirei a sorte grande! \xC9 ouro puro!"
+  - text: Tirei a sorte grande! E ouro puro!
     spriteConfigs:
     - spawnPos: {x: 0, y: 0}
       prefab: {fileID: 0}

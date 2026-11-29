@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventID: Sucesso em qualquer evento do animal feroz
   steps:
-  - text: "Uf\xE1! Consegui escapar, mas \xE9 bom n\xE3o passar mais ali!"
+  - text: Ufa! Consegui escapar, mas e bom nao passar mais ali!
     spriteConfigs:
     - spawnPos: {x: 0, y: 0}
       prefab: {fileID: 0}

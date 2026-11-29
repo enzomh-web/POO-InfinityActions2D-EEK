@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventID: Encontrar caminho
   steps:
-  - text: "Inacredit\xE1vel! Encontrei um novo caminho."
+  - text: Inacreditavel! Encontrei um novo caminho.
     spriteConfigs:
     - spawnPos: {x: 0, y: 0.25}
       prefab: {fileID: 6816455410716362594, guid: 0e5f9163c8a95023a94d04a8140cb65f, type: 3}

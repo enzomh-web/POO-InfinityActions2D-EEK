@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventID: Evento Inicial
   steps:
-  - text: "O que fa\xE7o agora?"
+  - text: O que faco agora?
     spriteConfigs:
     - spawnPos: {x: 0, y: 0.3}
       prefab: {fileID: 6816455410716362594, guid: 0e5f9163c8a95023a94d04a8140cb65f, type: 3}

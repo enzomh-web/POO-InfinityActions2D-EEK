@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventID: 
   steps:
-  - text: "Que pedra estranha, o que ser\xE1 que \xE9?"
+  - text: Que pedra estranha, o que sera que e?
     spriteConfigs:
     - spawnPos: {x: 0, y: 0}
       prefab: {fileID: 0}

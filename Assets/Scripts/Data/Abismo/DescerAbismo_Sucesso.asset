@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   eventID: Sucesso descer abismo
   steps:
-  - text: "Quase que tudo acaba, por pouco n\xE3o escorreguei e cai..."
+  - text: Quase que tudo acaba, por pouco nao escorreguei e cai...
     spriteConfigs:
     - spawnPos: {x: 0, y: 0.3}
       prefab: {fileID: 6816455410716362594, guid: 8161a85f586ca9279baa7e80d93734ad, type: 3}
